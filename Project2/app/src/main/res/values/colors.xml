@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Gym Assistant Colors -->
+    <color name="primary_green">#4CAF50</color>
+    <color name="primary_green_dark">#388E3C</color>
+    <color name="primary_green_light">#81C784</color>
+    <color name="accent_orange">#FF9800</color>
+    <color name="accent_red">#F44336</color>
+    <color name="accent_blue">#2196F3</color>
+    <color name="background_light">#F5F7FA</color>
+    <color name="background_card">#FFFFFF</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="success_green">#10B981</color>
+    <color name="warning_orange">#F59E0B</color>
+    <color name="error_red">#EF4444</color>
+    <color name="gradient_start">#667eea</color>
+    <color name="gradient_end">#764ba2</color>
+    <color name="score_excellent">#10B981</color>
+    <color name="score_good">#3B82F6</color>
+    <color name="score_fair">#F59E0B</color>
+    <color name="score_poor">#EF4444</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_shadow">#1A000000</color>
+    
+    <!-- Modern Gym App Colors (from reference projects) -->
+    <color name="mineShaft">#2C2B33</color>
+    <color name="bone_bg">#F8F4EE</color>
+    <color name="ash">#C8C4B7</color>
+    <color name="gym_gradient_start">#E87523</color>
+    <color name="gym_gradient_center">#D23A96</color>
+    <color name="gym_gradient_end">#D76C37C1</color>
+    
+    <!-- Modern Fitness App Colors (Purple/Pink Theme) -->
+    <color name="dark_bg">#0A0A0A</color>
+    <color name="dark_card">#1A1A1A</color>
+    <color name="purple_primary">#8B5CF6</color>
+    <color name="purple_dark">#6D28D9</color>
+    <color name="pink_accent">#EC4899</color>
+    <color name="pink_dark">#DB2777</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_gray">#9CA3AF</color>
+    <color name="divider_dark">#2A2A2A</color>
+</resources>

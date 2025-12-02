@@ -1,0 +1,45 @@
+{
+  "name": "sparkyfitnessserver",
+  "version": "0.15.9.6",
+  "main": "SparkyFitnessServer.js",
+  "scripts": {
+    "start": "nodemon --watch . --watch routes --watch services --watch models SparkyFitnessServer.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.50.0",
+    "axios": "^1.10.0",
+    "bcrypt": "^6.0.0",
+    "connect-pg-simple": "^10.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "date-fns": "^3.6.0",
+    "dotenv": "^17.0.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "express-session": "^1.18.1",
+    "express-validator": "^7.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "moment": "^2.30.1",
+    "multer": "^2.0.2",
+    "node-cache": "^5.1.2",
+    "node-cron": "^4.2.1",
+    "node-fetch": "^3.3.2",
+    "nodemailer": "^7.0.6",
+    "openid-client": "^5.7.0",
+    "otpauth": "^9.4.1",
+    "papaparse": "^5.5.3",
+    "pg": "^8.16.3",
+    "pg-format": "^1.0.4",
+    "speakeasy": "^2.0.0",
+    "undici": "^7.16.0",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

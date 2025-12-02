@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Bottom Control Panel -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="16dp"
+        app:cardBackgroundColor="@color/dark_card">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:padding="20dp">
+
+            <Button
+                android:id="@+id/btnToggleCamera"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:text="🔄"
+                android:textSize="24sp"
+                android:background="@drawable/btn_outline_purple"
+                android:textColor="@color/purple_primary"
+                android:layout_marginEnd="12dp"
+                android:minHeight="0dp"
+                android:minWidth="0dp" />
+
+            <Button
+                android:id="@+id/btnCapturePhoto"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:background="@drawable/btn_purple_primary"
+                android:text="📷"
+                android:textSize="32sp"
+                android:layout_marginEnd="12dp"
+                android:minHeight="0dp"
+                android:minWidth="0dp" />
+
+            <Button
+                android:id="@+id/btnRecordVideo"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:text="🎥"
+                android:textSize="24sp"
+                android:background="@drawable/btn_pink_primary"
+                android:textColor="@color/text_white"
+                android:minHeight="0dp"
+                android:minWidth="0dp" />
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>
